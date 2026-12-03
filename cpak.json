@@ -4,7 +4,7 @@
   "name": "KeePassXC",
   "description": "Store passwords in an encrypted local database.",
   "version": "2.7.12",
-  "image": "ghcr.io/containerpak/keepassxc@sha256:095ed5e4ebedb0c1f8ba752ba3b21608b41ea757f372d2c69fc1faa69e8cd220",
+  "image": "ghcr.io/containerpak/keepassxc@sha256:ae0a9f9c0afeb3bf6db6f13e492d928c0cf3bd56c45250c7b74e797a81cba00b",
   "binaries": [
     "/usr/bin/keepassxc"
   ],
